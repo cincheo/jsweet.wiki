@@ -1,5 +1,14 @@
 Welcome to the JSweet wiki!
 
+## Current sub-projects
+
+- [JSweet examples](https://github.com/cincheo/jsweet-examples)
+- [JSweet Threejs examples](https://github.com/cincheo/jsweet-examples-threejs)
+- Node example (to push to Github)
+- [Quick start project (template project)](https://github.com/cincheo/jsweet-quickstart)
+- Eclipse plugin (to push to Github)
+- [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
+
 ## Potential long-term sub-projects
 
 This preliminary list of potential sub-projects needs to be discussed to see which ones would be the more interesting and how we could set them up (who, how, when). Feel free to add you own ideas.
