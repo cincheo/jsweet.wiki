@@ -1,0 +1,11 @@
+Welcome to the JSweet wiki!
+
+# Potential long-term sub-projects
+
+This preliminary list of potential sub-projects needs to be discussed to see which ones would be the more interesting and how we could set them up (who, how, when). Feel free to add you own ideas.
+
+- High perf transpiler: this transpiler would compile directly to JavaScript so that it generates code much faster.
+- IntelliJ plugin.
+- Support for Java API: a minimum of Java API could be supported for programmers who would like this use case...
+- Online transpiler: access an online transpiler to be able to transpile without having to install JSweet (JavaScript client written in JSweet).
+- 
