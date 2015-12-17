@@ -6,7 +6,7 @@ Welcome to the JSweet wiki!
 - [JSweet Threejs examples](https://github.com/cincheo/jsweet-examples-threejs)
 - Node example (to push to Github)
 - [Quick start project (template project)](https://github.com/cincheo/jsweet-quickstart)
-- Eclipse plugin (to push to Github)
+- [Eclipse plugin](https://github.com/cincheo/jsweet-eclipse-plugin)
 - [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
 
 ## Potential long-term sub-projects
