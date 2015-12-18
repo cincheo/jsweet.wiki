@@ -19,3 +19,4 @@ This preliminary list of potential sub-projects needs to be discussed to see whi
 - Online transpiler: access an online transpiler to be able to transpile without having to install JSweet (JavaScript client written in JSweet).
 - Integrate to OSGi's enRoute
 - JSweet support for Gulpfile.js (WIP)
+- Full source map generation
