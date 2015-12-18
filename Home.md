@@ -20,3 +20,4 @@ This preliminary list of potential sub-projects needs to be discussed to see whi
 - Integrate to OSGi's enRoute
 - JSweet support for Gulpfile.js (WIP)
 - Full java source map generation
+- Support for JUnit (how to make it Eclipse compatible?)
