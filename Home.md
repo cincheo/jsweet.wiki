@@ -4,7 +4,7 @@ Welcome to the JSweet wiki!
 
 - [JSweet examples](https://github.com/cincheo/jsweet-examples)
 - [JSweet Threejs examples](https://github.com/cincheo/jsweet-examples-threejs)
-- Node example (to push to Github)
+- [JSweet + Node.js + Socket.IO example](https://github.com/lgrignon/jsweet-node-example)
 - [Quick start project (template project)](https://github.com/cincheo/jsweet-quickstart)
 - [Eclipse plugin](https://github.com/cincheo/jsweet-eclipse-plugin)
 - [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
@@ -18,3 +18,4 @@ This preliminary list of potential sub-projects needs to be discussed to see whi
 - Support for Java API: a minimum of Java API could be supported for programmers who would like this use case...
 - Online transpiler: access an online transpiler to be able to transpile without having to install JSweet (JavaScript client written in JSweet).
 - Integrate to OSGi's enRoute
+- JSweet support for Gulpfile.js (WIP)
