@@ -8,7 +8,7 @@ Welcome to the JSweet wiki!
 - [Quick start project (template project)](https://github.com/cincheo/jsweet-quickstart)
 - [Eclipse plugin](https://github.com/cincheo/jsweet-eclipse-plugin)
 - [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
-- [Graddle plugin](https://github.com/lgrignon/jsweet-gradle-plugin)
+- [Gradle plugin](https://github.com/lgrignon/jsweet-gradle-plugin)
 
 ## Roadmap (see the issues for more details)
 
