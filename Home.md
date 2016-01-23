@@ -1,5 +1,9 @@
 Welcome to the JSweet wiki!
 
+## News for developers (project status/short term roadmap)
+
+We are currently trying to release version 1.0.0. However during the release process, some issues were encountered with the candies versioning, which needs to be changed for long term support reasons. So, the 1.0.0 was released and cancelled right away (sorry about this). Version 1.0.0 will be properly announced when ready.
+
 ## Current sub-projects
 
 - [JSweet examples](https://github.com/cincheo/jsweet-examples)
@@ -9,11 +13,6 @@ Welcome to the JSweet wiki!
 - [Eclipse plugin](https://github.com/cincheo/jsweet-eclipse-plugin)
 - [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
 - [Gradle plugin](https://github.com/lgrignon/jsweet-gradle-plugin)
-
-## Roadmap (see the issues for more details)
-
--  RC1 (within days/weeks, once the last couple issues are dealt with).
--  IntelliJ plugin as a new sub-projects. Any experienced volunteers to help with this?
 
 ## Potential long-term sub-projects
 
