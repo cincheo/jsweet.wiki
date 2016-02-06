@@ -2,7 +2,7 @@ Welcome to the JSweet wiki!
 
 ## News for developers (project status/short term roadmap)
 
-We are currently trying to release version 1.0.0. However during the release process, some issues were encountered with the candies versioning, which needs to be changed for long term support reasons. So, the 1.0.0 was released and cancelled right away (sorry about this). Version 1.0.0 will be properly announced when ready.
+Current target: 1.1.0 (filter the issues on 1.1.0 milestone).
 
 ## Current sub-projects
 
