@@ -1,6 +1,6 @@
 Welcome to the JSweet wiki!
 
-## News for developers (project status/short term roadmap)
+## News for developers ([see all issues](https://github.com/cincheo/jsweet/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A1.2.0%20))
 
 Current target: 1.2.0 (filter the issues on 1.2.0 milestone).
 
