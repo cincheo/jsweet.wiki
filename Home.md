@@ -33,18 +33,19 @@ o.$mixin(MyMixin.class).addedMethod();
 
 Add/change the following utility methods:
 
-- jsweet.lang.Object $get(String key)
-- String $getString(String key)
-- boolean $getBoolean(String key)
-- double $getNumber(String key)
-- Object $getObject(String key)
-- jsweet.lang.Object $apply(Object... args)
-- String $applyForString(Object... args)
-- boolean $applyForBoolean(Object... args)
-- double $applyForNumber(Object... args)
-- Object $applyForObject(Object... args)
+- ``<T> T $mixin(Class<T> mixinClass)``
+- ``jsweet.lang.Object $get(String key)``
+- ``String $getString(String key)``
+- ``boolean $getBoolean(String key)``
+- ``double $getNumber(String key)``
+- ``Object $getObject(String key)``
+- ``jsweet.lang.Object $apply(Object... args)``
+- ``String $applyForString(Object... args)``
+- ``boolean $applyForBoolean(Object... args)``
+- ``double $applyForNumber(Object... args)``
+- ``Object $applyForObject(Object... args)``
 
-Change the current convention of ``apply()`` as ``$apply``
+Change the current convention of ``apply()`` as ``$apply()``
 
 Remove the ``jsweet.util.Globals.$apply()``, ``jsweet.util.Globals.$get()``, ``jsweet.util.Globals.$set()`` utility methods (should use the new Object API instead).
 
