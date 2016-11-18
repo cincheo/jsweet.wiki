@@ -53,8 +53,8 @@ Rename ``jsweet.util.Globals.object()`` to ``jsweet.util.Globals.$object()`` for
 
 ### Handle system APIs as regular candies
 
-```jsweet.dom``` -> ```def.dom```
-```jsweet.lang``` -> ```def.js```
+- ```jsweet.dom``` -> ```def.dom```
+- ```jsweet.lang``` -> ```def.js```
 
 We then need to be able to declare the "system" packages to handle special cases (could be a transpiler option or an annotation on the package).
 
