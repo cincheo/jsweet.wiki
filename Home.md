@@ -2,26 +2,58 @@ Welcome to the JSweet wiki!
 
 ## News for developers (project status/short term roadmap)
 
-Current target: 1.1.0 (filter the issues on 1.1.0 milestone).
+Current target: 1.2.0 (filter the issues on 1.2.0 milestone).
 
-## Current sub-projects
+## Next version (1.3 or 2.0) wishlist
 
-- [JSweet examples](https://github.com/cincheo/jsweet-examples)
-- [JSweet Threejs examples](https://github.com/cincheo/jsweet-examples-threejs)
-- [JSweet + Node.js + Socket.IO example](https://github.com/lgrignon/jsweet-node-example)
-- [Quick start project (template project)](https://github.com/cincheo/jsweet-quickstart)
-- [Eclipse plugin](https://github.com/cincheo/jsweet-eclipse-plugin)
-- [Maven plugin](https://github.com/lgrignon/jsweet-maven-plugin)
-- [Gradle plugin](https://github.com/lgrignon/jsweet-gradle-plugin)
+### Mixins
 
-## Potential long-term sub-projects
+Current mixins are not standard and too complicated to use in a regular Java environment (they require a plugin or a specific classpath configuration). We need to make mixins easier. Something like:
 
-This preliminary list of potential sub-projects needs to be discussed to see which ones would be the more interesting and how we could set them up (who, how, when). Feel free to add you own ideas.
+```java
+public class MyClass extends jsweet.lang.Object { }
+```
 
-- High perf transpiler: this transpiler would compile directly to JavaScript so that it generates code much faster.
-- Java API Plugins: a way to declare plugins that would allow some Java APIs to be used. A configuration file will declare the plugin entry points (note that plugins could come as external JavaScript implementation - for instance a JavaScript API for java.util, or as internal transformations that don't require any runtime).
-- Online transpiler: access an online transpiler to be able to transpile without having to install JSweet (JavaScript client written in JSweet).
-- Integrate to OSGi's enRoute
-- JSweet support for Gulpfile.js (WIP)
-- Full java source map generation
-- Support for JUnit (how to make it Eclipse compatible?)
+```java
+@Mixin
+public class MyMixin extends MyClass {
+  public void addedMethod();
+  public String addedProperty
+}
+```
+
+Usage:
+
+```java
+MyClass o = ...;
+o.$mixin(MyMixin.class).addedMethod();
+```
+
+### Better jsweet.lang.Object and util APIs
+
+Add/change the following utility methods:
+
+- jsweet.lang.Object $get(String key)
+- String $getString(String key)
+- boolean $getBoolean(String key)
+- double $getNumber(String key)
+- Object $getObject(String key)
+- jsweet.lang.Object $apply(Object... args)
+- String $applyForString(Object... args)
+- boolean $applyForBoolean(Object... args)
+- double $applyForNumber(Object... args)
+- Object $applyForObject(Object... args)
+
+Change the current convention of ``apply()`` as ``$apply``
+
+Remove the ``jsweet.util.Globals.$apply()``, ``jsweet.util.Globals.$get()``, ``jsweet.util.Globals.$set()`` utility methods (should use the new Object API instead).
+
+Rename ``jsweet.util.Globals.object()`` to ``jsweet.util.Globals.$object()`` for consistency reason and avoid clashes with local variables. Same for ``string``, ``number`` utility methods?
+
+### Handle system APIs as regular candies
+
+```jsweet.dom``` -> ```def.dom```
+```jsweet.lang``` -> ```def.js```
+
+We then need to be able to declare the "system" packages to handle special cases (could be a transpiler option or an annotation on the package).
+
