@@ -44,7 +44,7 @@ Add/change the following utility methods:
 - ``boolean $applyForBoolean(Object... args)``
 - ``double $applyForNumber(Object... args)``
 - ``Object $applyForObject(Object... args)``
-<p style="color: red">
+<p style="color: red; background-color: pink;">
 test
 </p>
 
