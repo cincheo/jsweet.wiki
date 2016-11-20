@@ -35,6 +35,7 @@ Add/change the following utility methods:
 
 - ``<T> T $mixin(Class<T> mixinClass)``
 - ``jsweet.lang.Object $get(String key)``
+- ? ``<T extends jsweet.lang.Object> T $getAs(String key)``
 - ``String $getString(String key)``
 - ``boolean $getBoolean(String key)``
 - ``double $getNumber(String key)``
@@ -44,9 +45,8 @@ Add/change the following utility methods:
 - ``boolean $applyForBoolean(Object... args)``
 - ``double $applyForNumber(Object... args)``
 - ``Object $applyForObject(Object... args)``
-<p style="color: red; background-color: pink;">
-test
-</p>
+- ? ``<T extends jsweet.lang.Object> T $any()``
+
 
 Change the current convention of ``apply()`` as ``$apply()``
 
