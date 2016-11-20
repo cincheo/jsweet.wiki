@@ -44,6 +44,9 @@ Add/change the following utility methods:
 - ``boolean $applyForBoolean(Object... args)``
 - ``double $applyForNumber(Object... args)``
 - ``Object $applyForObject(Object... args)``
+<p style="color: red">
+test
+</p>
 
 Change the current convention of ``apply()`` as ``$apply()``
 
