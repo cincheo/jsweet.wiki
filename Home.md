@@ -47,6 +47,9 @@ Add/change the following utility methods:
 - ``Object $applyForObject(Object... args)``
 - ? ``<T extends jsweet.lang.Object> T $any()``
 
+Add a cast method to jsweet.lang.Array<T>:
+
+- ``T[] toArray()``
 
 Change the current convention of ``apply()`` as ``$apply()``
 
