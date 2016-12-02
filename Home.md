@@ -46,6 +46,8 @@ Add/change the following utility methods:
 - ``double $applyForNumber(Object... args)``
 - ``Object $applyForObject(Object... args)``
 - ? ``<T extends jsweet.lang.Object> T $any()``
+- ``Object $macro(boolean condition, String typeScriptCode)``
+- ``Object $macro(String typeScriptCode)``
 
 Add a cast method to jsweet.lang.Array<T>:
 
