@@ -6,6 +6,8 @@ Current target: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issues
 
 ## Next version (1.3 or 2.0) wishlist
 
+### Enhanced source maps (?)
+
 ### Mixins
 
 Current mixins are not standard and too complicated to use in a regular Java environment (they require a plugin or a specific classpath configuration). We need to make mixins easier. Something like:
