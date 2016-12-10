@@ -51,11 +51,20 @@ Add/change the following utility methods:
 - ``Object $macro(boolean condition, String typeScriptCode)``
 - ``Object $macro(String typeScriptCode)``
 
-Add a cast method to jsweet.lang.Array<T>:
+*Make annoying cast methods (Globals.object, Globals.string) less necessary*
+- JSweet APIs should rather return JSweet types than Java types (eg: `jsweet.lang.String.substring(): jsweet.lang.String`), as well as it should accept both versions in parameters to increase interop (eg: `jsweet.lang.String concat(java.lang.String... strings)` AND `jsweet.lang.String concat(jsweet.lang.String... strings)`)
+- Provide getAs methods: jsweet.lang.Object.toJava() => java.lang.Object, we could also use contravariance to make it easy:
+```
+jsweet.lang.String extends jsweet.lang.Object {
+  java.lang.String toJava();
+}
+```
+
+*Add a cast method to jsweet.lang.Array<T>:*
 
 - ``T[] toArray()``
 
-Change the current convention of ``apply()`` as ``$apply()``
+*Change the current convention of ``apply()`` as ``$apply()``*
 
 Remove the ``jsweet.util.Globals.$apply()``, ``jsweet.util.Globals.$get()``, ``jsweet.util.Globals.$set()`` utility methods (should use the new Object API instead).
 
