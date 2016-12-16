@@ -2,11 +2,9 @@ Welcome to the JSweet wiki!
 
 ## Current target version
 
-Current target: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A1.2.0%20)).
+Current version: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A1.2.0%20)).
 
-## Next version (1.3 or 2.0) wishlist
-
-### Enhanced source maps (?)
+## Next version (2.0) wishlist
 
 ### Mixins
 
@@ -28,14 +26,13 @@ Usage:
 
 ```java
 MyClass o = ...;
-o.$mixin(MyMixin.class).addedMethod();
+((MyMixin)o).addedMethod();
 ```
 
 ### Better jsweet.lang.Object and util APIs
 
 Add/change the following utility methods:
 
-- ``<T> T $mixin(Class<T> mixinClass)``
 - ``jsweet.lang.Object $get(String key)``
 - ? ``<T extends jsweet.lang.Object> T $getAs(String key)``
 - ``String $getString(String key)``
