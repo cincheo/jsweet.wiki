@@ -50,6 +50,7 @@ Add/change the following utility methods:
 
 *Make annoying cast methods (Globals.object, Globals.string) less necessary*
 - JSweet APIs should rather return JSweet types than Java types (eg: `jsweet.lang.String.substring(): jsweet.lang.String`), as well as it should accept both versions in parameters to increase interop (eg: `jsweet.lang.String concat(java.lang.String... strings)` AND `jsweet.lang.String concat(jsweet.lang.String... strings)`)
+- Use CharSequence implementation for JSweet strings (?)
 - Provide getAs methods: jsweet.lang.Object.toJava() => java.lang.Object, we could also use contravariance to make it easy:
 ```
 jsweet.lang.String extends jsweet.lang.Object {
