@@ -6,6 +6,9 @@ Current version: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issue
 
 ## Next version (2.0) wishlist
 
+### Better hashCode / equals handling
+https://github.com/cincheo/jsweet/issues/199
+
 ### Mixins
 
 Current mixins are not standard and too complicated to use in a regular Java environment (they require a plugin or a specific classpath configuration). We need to make mixins easier. Something like:
