@@ -6,6 +6,8 @@ Current version: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issue
 
 ## Next version (2.0) wishlist
 
+### ES6 core candy with Symbol.iterator / Iterable support
+
 ### Better hashCode / equals handling
 https://github.com/cincheo/jsweet/issues/199
 
