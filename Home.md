@@ -76,7 +76,7 @@ Remove the ``jsweet.util.Globals.$apply()``, ``jsweet.util.Globals.$get()``, ``j
 
 Rename ``jsweet.util.Globals.object()`` to ``jsweet.util.Globals.$object()`` for consistency reason and avoid clashes with local variables. Same for ``string``, ``number`` utility methods?
 
-### Handle system APIs as regular candies
+### Handle system APIs as regular candies *DONE*
 
 - ```jsweet.dom``` -> ```def.dom```
 - ```jsweet.lang``` -> ```def.js```
