@@ -83,10 +83,12 @@ Rename ``jsweet.util.Globals.object()`` to ``jsweet.util.Globals.$object()`` for
 
 We then need to be able to declare the "system" packages to handle special cases (could be a transpiler option or an annotation on the package).
 
-### Candies generation tool
+### Candies generation tool [Louis] *DONE* 
 Useful for private or custom .d.ts definitions *or* to scaffold a not properly handled automatically generated candy
 Example:
 ```
 mvn jsweet:generate-candy ./typings/myLib/myLib.d.ts ./typings/dependency/dep.d.ts
 ```
 It could be pretty straightforward to implement by calling the existing online candy generator (simple ajax POST to a Web API: send the .d.ts and its dependencies to the given URL, and download the resulting candy JAR with javadoc)
+
+**Project**: candy-generator
