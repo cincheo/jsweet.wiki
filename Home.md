@@ -9,7 +9,7 @@ Current version: 1.2.0 ([see all issues](https://github.com/cincheo/jsweet/issue
 ### ES6 core candy with Symbol.iterator / Iterable support [Louis]
 
 ### Contributions page:
-How to run
+How to fork & setup project, run tests and submit PR explained
 
 ### Better hashCode / equals handling
 https://github.com/cincheo/jsweet/issues/199
